@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="resources/icon.png" width="96" height="96" alt="SmartWiFi AI Logo" />
-</p>
 
 <h1 align="center">SmartWiFi AI</h1>
 
